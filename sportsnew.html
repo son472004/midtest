@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html class="dark" lang="vi">
+<head>
+  <meta charset="utf-8"/>
+  <meta  name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SportZone - Tin tức &amp; Trang chủ</title>
+  
+  <!-- Plus Jakarta Sans Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+  
+  <!-- Custom CSS cho trang 2 -->
+  <link rel="stylesheet" href="style2.css">
+  
+  <!-- Tailwind CSS v3 CDN -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+  <!-- Cấu hình Tailwind riêng cho trang 2 (Phải load trước CDN) -->
+  <script src="index2.js"></script>
+</head>
+<body class="min-h-screen flex flex-col">
+  <!-- BEGIN: MainHeader -->
+  <header class="sticky top-0 z-50 bg-surface border-b border-surface-bright/20 px-6 py-4" data-purpose="main-navigation">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <div class="flex items-center gap-12">
+        <h1 class="text-2xl font-extrabold text-primary tracking-tight">SportZone</h1>
+        <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-gray-300">
+          <a class="hover:text-primary hover:drop-shadow-[0_0_12px_rgba(249,115,22,0.9)] transition-all duration-300" href="portfolio.html">Hồ sơ</a>
+          <a class="text-white border-b-2 border-primary pb-1" href="sportsnew.html">Tin tức thể thao</a>
+          <a class="hover:text-primary hover:drop-shadow-[0_0_12px_rgba(249,115,22,0.9)] transition-all duration-300" href="matchprogress.html">Diễn biến trận đấu</a>
+        </nav>
+      </div>
+      <div class="flex items-center gap-4">
+        <div class="relative hidden sm:block">
+          <input class="bg-surface-container border-none text-sm rounded-full pl-10 pr-4 py-2 w-64 focus:ring-1 focus:ring-primary text-gray-200" placeholder="Tìm kiếm tin tức, trận đấu..." type="text"/>
+          <svg class="w-4 h-4 absolute left-3 top-2.5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+        </div>
+        <button class="bg-primary hover:bg-orange-600 text-white px-6 py-2 rounded-md text-sm font-bold transition-all">Đăng nhập</button>
+      </div>
+    </div>
+  </header>
+  <!-- END: MainHeader -->
+
+  <main class="flex-grow max-w-7xl mx-auto w-full px-6 py-8">
+    <!-- BEGIN: HeroGrid -->
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-12">
+      <!-- Main Featured Article -->
+      <article class="lg:col-span-2 relative group overflow-hidden rounded-xl border border-surface-bright/20 bg-surface-container" data-purpose="featured-news">
+        <div class="aspect-video w-full overflow-hidden">
+          <img alt="Vietnam vs Singapore Hero" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXC9R6iCmgX7d5yeNyeVbaRKLBuiDcqXLB2m5zBzDGkN2eZ6uicpLIprhZo-7xbXpLP1CcZDFYtW0PfAVO6jInGDfLedLYxPL2SqikRquzyM0ckBWj0OhpimdVnSgpPWUc0Jajja0V2Z2ShVYXoRlXk-_hDP0JXPchE3uvyrjzX_CJmJuAOo7rGCBwiwncrK4Qgc4ML3GeTiMdC7R8LpFdcCXAk2XFtkJn-JZc_TaZYaMwAKLzCsX_xj-8zKh5_kpjqQ"/>
+          <div class="absolute inset-0 gradient-overlay"></div>
+        </div>
+        <div class="absolute bottom-0 left-0 p-8 w-full">
+          <span class="inline-block bg-primary text-white text-[10px] font-bold px-2 py-1 rounded mb-3 tracking-wider uppercase">PHÂN TÍCH CHUYÊN SÂU</span>
+          <h2 class="text-3xl font-bold text-white mb-3 leading-tight group-hover:text-primary transition-colors">NHẬN ĐỊNH VIỆT NAM VÀ SINGAPORE: Mệnh lệnh phải thắng</h2>
+          <p class="text-gray-300 text-sm max-w-2xl">ĐT Việt Nam hướng đến chiến thắng tiếp theo tại bảng A - AFF CUP 2026 khi nằm trong tay lợi thế sân nhà và đội tuyển SINGAPORE không phải đối thủ quá mạnh.</p>
+        </div>
+      </article>
+      
+      <!-- Sidebar: Quick News -->
+      <aside class="bg-surface-container rounded-xl border border-surface-bright/20 overflow-hidden" data-purpose="news-feed">
+        <div class="bg-surface-container-high p-4 border-b border-surface-bright/10">
+          <h3 class="text-primary font-bold text-sm tracking-widest uppercase text-center">DANH SÁCH BẢN TIN NHANH</h3>
+        </div>
+        <div class="p-2 custom-scrollbar overflow-y-auto max-h-[500px]">
+          <!-- News Item 1 -->
+          <div class="p-4 border-b border-surface-bright/10 hover:bg-surface-bright/5 transition-colors cursor-pointer group">
+            <h4 class="text-white text-sm font-bold leading-snug group-hover:text-primary mb-2 uppercase">REAL MADRID lên tiếng chốt việc bán VINICIUS cho ARSENAL</h4>
+            <p class="text-xs text-gray-500 flex items-center gap-2">Tác giả: <span class="text-gray-300">Hoàng Cầm</span></p>
+          </div>
+          <!-- News Item 2 -->
+          <div class="p-4 border-b border-surface-bright/10 hover:bg-surface-bright/5 transition-colors cursor-pointer group">
+            <h4 class="text-white text-sm font-bold leading-snug group-hover:text-primary mb-2 uppercase">EVERTON hét giá ngôi sao 70 triệu bảng, MU đối mặt thử đáng gờm</h4>
+            <p class="text-xs text-gray-500 flex items-center gap-2">Tác giả: <span class="text-gray-300">Gia Hưng</span></p>
+          </div>
+          <!-- News Item 3 -->
+          <div class="p-4 border-b border-surface-bright/10 hover:bg-surface-bright/5 transition-colors cursor-pointer group">
+            <h4 class="text-white text-sm font-bold leading-snug group-hover:text-primary mb-2 uppercase">Xác nhận HLV Kim Sang Sik sẽ tạm thời phụ trách vai trò HLV cho đội tuyển U23 Việt Nam</h4>
+            <p class="text-xs text-gray-500 flex items-center gap-2">Tác giả: <span class="text-gray-300">Gia Bảo</span></p>
+          </div>
+          <!-- News Item 4 -->
+          <div class="p-4 hover:bg-surface-bright/5 transition-colors cursor-pointer group">
+            <h4 class="text-white text-sm font-bold leading-snug group-hover:text-primary mb-2 uppercase">HLV Tây Ban Nha chiêu mộ tiền đạo vô địch AFF Cup cùng ĐT Việt Nam</h4>
+            <p class="text-xs text-gray-500 flex items-center gap-2">Tác giả: <span class="text-gray-300">Quang Hải</span></p>
+          </div>
+        </div>
+      </aside>
+    </div>
+    <!-- END: HeroGrid -->
+
+    <!-- BEGIN: MatchSchedule -->
+    <section class="mb-12" data-purpose="schedule-section">
+      <div class="flex items-center justify-between mb-6">
+        <h3 class="text-xl font-bold flex items-center gap-3">
+          <span class="w-1.5 h-6 bg-primary rounded-full"></span>
+          Lịch thi đấu AFF Cup
+        </h3>
+        <a class="text-primary text-sm font-bold flex items-center gap-2 hover:underline" href="#">
+          Xem tất cả lịch thi đấu
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+        </a>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+        <!-- Match Card 1 -->
+        <div class="bg-surface-container border border-surface-bright/20 p-4 rounded-lg hover:border-primary/50 transition-all">
+          <div class="flex justify-between items-center text-[10px] text-gray-500 mb-4 font-bold">
+            <span>28/07</span>
+            <span class="text-primary">KT</span>
+          </div>
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-3">
+                <img alt="Malaysia" class="w-6 h-4 rounded-sm object-cover" src="https://flagcdn.com/w40/my.png"/>
+                <span class="text-sm font-medium">Malaysia</span>
+              </div>
+              <span class="font-bold">4</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-3">
+                <img alt="Lào" class="w-6 h-4 rounded-sm object-cover" src="https://flagcdn.com/w40/la.png"/>
+                <span class="text-sm font-medium">Lào</span>
+              </div>
+              <span class="font-bold">0</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Match Card 2 -->
+        <div class="bg-surface-container border border-surface-bright/20 p-4 rounded-lg hover:border-primary/50 transition-all">
+          <div class="flex justify-between items-center text-[10px] text-gray-500 mb-4 font-bold">
+            <span>31/07</span>
+            <span>SẮP DIỄN RA</span>
+          </div>
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-3">
+                <img alt="Đông Timor" class="w-6 h-4 rounded-sm object-cover" src="https://flagcdn.com/w40/tl.png"/>
+                <span class="text-sm font-medium">Đông Timor</span>
+              </div>
+              <span class="text-xs text-gray-400">17:00</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-3">
+                <img alt="Indonesia" class="w-6 h-4 rounded-sm object-cover" src="https://flagcdn.com/w40/id.png"/>
+                <span class="text-sm font-medium">Indonesia</span>
+              </div>
+              <span class="text-xs text-gray-400">—</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Match Card 3 (Featured Upcoming) -->
+        <div class="bg-surface-container border-2 border-primary p-4 rounded-lg shadow-lg shadow-primary/10 relative overflow-hidden">
+          <div class="absolute top-0 right-0 p-1">
+            <div class="bg-primary text-[8px] text-white font-black px-1.5 rounded-bl">HOT</div>
+          </div>
+          <div class="flex justify-between items-center text-[10px] text-gray-500 mb-4 font-bold">
+            <span class="text-primary">31/07</span>
+            <span class="text-primary animate-pulse">SẮP TRỰC TIẾP</span>
+          </div>
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-3">
+                <img alt="Việt Nam" class="w-6 h-4 rounded-sm object-cover" src="https://flagcdn.com/w40/vn.png"/>
+                <span class="text-sm font-bold">Việt Nam</span>
+              </div>
+              <span class="text-xs font-black text-white">20:00</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-3">
+                <img alt="Singapore" class="w-6 h-4 rounded-sm object-cover" src="https://flagcdn.com/w40/sg.png"/>
+                <span class="text-sm font-bold">Singapore</span>
+              </div>
+              <span class="text-xs text-gray-400">—</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Match Card 4 -->
+        <div class="bg-surface-container border border-surface-bright/20 p-4 rounded-lg hover:border-primary/50 transition-all">
+          <div class="flex justify-between items-center text-[10px] text-gray-500 mb-4 font-bold">
+            <span>01/08</span>
+            <span>SẮP DIỄN RA</span>
+          </div>
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-3">
+                <img alt="Lào" class="w-6 h-4 rounded-sm object-cover" src="https://flagcdn.com/w40/la.png"/>
+                <span class="text-sm font-medium">Lào</span>
+              </div>
+              <span class="text-xs text-gray-400">17:00</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-3">
+                <img alt="Philipines" class="w-6 h-4 rounded-sm object-cover" src="https://flagcdn.com/w40/ph.png"/>
+                <span class="text-sm font-medium">Philipines</span>
+              </div>
+              <span class="text-xs text-gray-400">—</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END: MatchSchedule -->
+  </main>
+
+  <!-- BEGIN: MainFooter -->
+  <footer class="bg-surface-dim border-t border-surface-bright/20 py-12 px-6 mt-auto" data-purpose="site-footer">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+        <div class="col-span-1">
+          <h4 class="text-xl font-extrabold text-primary mb-4">SportZone</h4>
+          <p class="text-xs text-gray-400 leading-relaxed">
+            Điểm đến hàng đầu cho các bài phân tích bóng đá chuyên sâu, tỉ số trực tiếp và tin tức thể thao chính thống tại Đông Nam Á.
+          </p>
+        </div>
+        <div>
+          <h5 class="text-sm font-bold text-white mb-4">LIÊN KẾT NHANH</h5>
+          <ul class="text-xs text-gray-400 space-y-3">
+            <li><a class="hover:text-primary transition-colors" href="portfolio.html">Hồ sơ</a></li>
+            <li><a class="hover:text-primary transition-colors" href="sportsnew.html">Tin tức thể thao</a></li>
+            <li><a class="hover:text-primary transition-colors" href="matchprogress.html">Video trận đấu</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5 class="text-sm font-bold text-white mb-4">LIÊN HỆ</h5>
+          <ul class="text-xs text-gray-400 space-y-3">
+            <li>Địa chỉ: 281 Trần Hưng Đạo, Tp. Hồ Chí Minh</li>
+            <li>Điện thoại: 0907012039</li>
+            <li>Email: sonpham2004123@gmail.com</li>
+          </ul>
+        </div>
+        <div>
+          <h5 class="text-sm font-bold text-white mb-4">THEO DÕI</h5>
+          <div class="flex gap-4">
+            <a aria-label="Mạng xã hội 1" class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center hover:bg-primary transition-all" href="https://www.facebook.com/son.nhat.3110">
+              <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12c0-5.523-4.477-10-10-10z"></path></svg>
+            </a>
+            <a aria-label="Mạng xã hội 2" class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center hover:bg-primary transition-all" href="https://github.com/son472004">
+              <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg>
+            </a>
+            <a aria-label="Gửi Email" class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center hover:bg-primary transition-all" href="https://mail.google.com/mail/u/1/#inbox">
+              <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M20 4H4C2.9 4 2.01 4.9 2.01 6L2 18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM20 18H4V8L12 13L20 8V18ZM12 11L4 6H20L12 11Z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="flex flex-col md:flex-row justify-between items-center pt-8 border-t border-surface-bright/10 text-[10px] text-gray-500">
+        <p>© 2026 Student Portfolio - NTTU NIIE Institute. Bản quyền đã được bảo lưu.</p>
+        <div class="flex gap-6 mt-4 md:mt-0">
+          <a class="hover:text-white transition-colors" href="#">Chính sách bảo mật</a>
+          <a class="hover:text-white transition-colors" href="#">Điều khoản dịch vụ</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- END: MainFooter -->
+</body>
+</html>
