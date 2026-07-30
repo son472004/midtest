@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html class="dark" lang="vi">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nhật Sơn | Portfolio - SportZone</title>
+  
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Custom JS for Tailwind Config (Must load before Tailwind CDN) -->
+  <script src="script.js"></script>
+  
+  <!-- Tailwind CSS CDN with Plugins -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+</head>
+<body class="min-h-screen flex flex-col">
+  <!-- BEGIN: MainHeader -->
+  <header class="border-b border-white/5 py-4 px-6 md:px-12 flex items-center justify-between sticky top-0 z-50 bg-brand-dark/95 backdrop-blur-md">
+    <div class="flex items-center gap-8">
+      <h1 class="text-2xl font-extrabold text-brand-orange tracking-tight">SportZone</h1>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-semibold uppercase tracking-wider">
+        <a class="text-brand-orange border-b-2 border-brand-orange pb-1" href="index1.html">Hồ sơ</a>
+        <a class="hover:text-brand-orange hover:drop-shadow-[0_0_12px_rgba(249,115,22,0.9)] transition-all duration-300" href="index2.html">Tin tức thể thao</a>
+        <a class="hover:text-brand-orange hover:drop-shadow-[0_0_12px_rgba(249,115,22,0.9)] transition-all duration-300" href="index3.html">Diễn biến trận đấu</a>
+      </nav>
+    </div>
+    <div class="flex items-center gap-4">
+      <div class="hidden lg:flex items-center bg-brand-surface border border-white/10 rounded-full px-4 py-1.5">
+        <svg class="h-4 w-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+        </svg>
+        <input class="bg-transparent border-none focus:ring-0 text-sm w-48 text-gray-300" placeholder="Tìm kiếm trận đấu..." type="text"/>
+      </div>
+      <button class="bg-brand-orange text-white px-5 py-1.5 rounded text-sm font-bold uppercase hover:bg-orange-600 transition-colors">Đăng nhập</button>
+    </div>
+  </header>
+  <!-- END: MainHeader -->
+
+  <main class="flex-grow">
+    <!-- BEGIN: HeroSection -->
+    <section class="max-w-6xl mx-auto px-6 py-16 md:py-24">
+      <div class="flex flex-col md:flex-row items-center gap-12">
+        <div class="relative">
+          <div class="w-48 h-48 md:w-64 md:h-64 rounded-full border-4 border-brand-orange/30 overflow-hidden">
+            <img alt="Nhat Son Profile" class="w-full h-full object-cover" src="avatar.png"/>
+          </div>
+          <div class="absolute -bottom-4 -right-4 bg-brand-orange p-3 rounded-eight shadow-xl">
+            <svg class="h-6 w-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+            </svg>
+          </div>
+        </div>
+        <div class="text-center md:text-left space-y-4">
+          <span class="inline-block px-3 py-1 bg-brand-orange/10 text-brand-orange text-xs font-bold rounded uppercase tracking-widest border border-brand-orange/20">ĐANG SẴN SÀNG CHO CÔNG VIỆC</span>
+          <h2 class="text-4xl md:text-6xl font-black uppercase tracking-tight">XIN CHÀO, TÔI LÀ <span class="text-brand-orange">NHẬT SƠN</span></h2>
+          <p class="text-xl text-gray-400 font-medium">Lập trình viên Web &amp; Người đam mê thể thao</p>
+          <div class="pt-4">
+            <button class="bg-brand-orange hover:bg-orange-600 text-white font-bold py-3 px-8 rounded uppercase transition-all transform hover:scale-105">
+              XEM CÁC DỰ ÁN CỦA TÔI
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END: HeroSection -->
+
+    <!-- BEGIN: SkillsSection -->
+    <section class="bg-brand-surface-low/50 py-16 border-y border-white/5">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="flex items-center gap-3 mb-8">
+          <div class="w-1.5 h-6 bg-brand-orange"></div>
+          <h3 class="text-2xl font-bold uppercase tracking-tight">KỸ NĂNG CHUYÊN MÔN</h3>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="glass-card skill-card p-6 rounded-eight">
+            <h4 class="text-brand-orange font-bold text-lg mb-4 uppercase">Frontend Dev</h4>
+            <p class="text-gray-400 leading-relaxed">HTML5, CSS3, JavaScript, Responsive, JS, Python, C#</p>
+          </div>
+          <div class="glass-card skill-card p-6 rounded-eight">
+            <h4 class="text-brand-orange font-bold text-lg mb-4 uppercase">CƠ SỞ DỮ LIỆU &amp; SQL</h4>
+            <p class="text-gray-400 leading-relaxed">SQL Server, T-SQL, Stored Procedures</p>
+          </div>
+          <div class="glass-card skill-card p-6 rounded-eight">
+            <h4 class="text-brand-orange font-bold text-lg mb-4 uppercase">UI/UX Design</h4>
+            <p class="text-gray-400 leading-relaxed">Figma, Wireframing, Design System</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END: SkillsSection -->
+
+    <!-- BEGIN: AboutMe -->
+    <section class="max-w-6xl mx-auto px-6 py-16">
+      <div class="flex flex-col md:flex-row gap-12 items-start">
+        <div class="flex-1 space-y-6">
+          <div class="flex items-center gap-3">
+            <div class="w-1.5 h-6 bg-brand-orange"></div>
+            <h3 class="text-2xl font-bold uppercase tracking-tight">VỀ TÔI</h3>
+          </div>
+          <div class="glass-card p-8 rounded-eight border-l-4 border-l-brand-orange">
+            <p class="text-lg text-gray-300 leading-relaxed">
+              Tôi là sinh viên năm cuối trường Đại học Nguyễn Tất Thành (NTTU). Trong bốn năm qua, tôi và các cộng sự của mình đã phát triển nhiều trang web với nhiều tính năng khác nhau, bao gồm các trang web đấu giá, dịch vụ cho thuê và cửa hàng trực tuyến. Hiện tại, chúng tôi đang thiết kế một trò chơi 2D cho khóa học chuyên ngành của mình. Tôi luôn tìm cách kết hợp niềm đam mê công nghệ với tinh thần kỷ luật và chính xác của thể thao.
+            </p>
+          </div>
+        </div>
+        <div class="w-full md:w-80 glass-card p-6 rounded-eight relative overflow-hidden group">
+          <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+            <svg class="h-24 w-24" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+            </svg>
+          </div>
+          <div class="relative z-10">
+            <span class="text-xs font-bold text-brand-orange uppercase tracking-widest">TRẠNG THÁI HOẠT ĐỘNG</span>
+            <h4 class="text-xl font-extrabold mt-1 mb-6">Sẵn sàng cho dự án</h4>
+            <div class="space-y-4">
+              <div class="flex justify-between items-center text-sm border-b border-white/5 pb-2">
+                <span class="text-gray-500 uppercase font-bold">SỐ NĂM KINH NGHIỆM</span>
+                <span class="font-bold text-white text-lg">4+</span>
+              </div>
+              <div class="flex justify-between items-center text-sm border-b border-white/5 pb-2">
+                <span class="text-gray-500 uppercase font-bold">DỰ ÁN</span>
+                <span class="font-bold text-white text-lg">12</span>
+              </div>
+              <div class="flex justify-between items-center text-sm">
+                <span class="text-gray-500 uppercase font-bold">CAM KẾT</span>
+                <span class="font-bold text-white text-lg">100%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END: AboutMe -->
+  </main>
+
+  <!-- BEGIN: Footer -->
+  <footer class="bg-brand-surface-low border-t border-white/10 mt-12">
+    <div class="max-w-6xl mx-auto px-6 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+        <div class="space-y-4">
+          <h3 class="text-xl font-bold text-white tracking-tight">SportZone</h3>
+          <p class="text-sm text-gray-500 leading-relaxed">
+            Điểm đến hàng đầu của bạn cho các phân tích bóng đá chuyên sâu, tỉ số trực tiếp và báo chí thể thao chuyên nghiệp khắp Đông Nam Á.
+          </p>
+        </div>
+        <div class="space-y-4">
+          <h4 class="text-xs font-bold text-gray-400 uppercase tracking-widest">LIÊN HỆ</h4>
+          <div class="text-sm text-gray-500 space-y-2">
+            <p>Địa chỉ: 281 Trần Hưng Đạo, kp.6, phường Bà Rịa, Tp. Hồ Chí Minh</p>
+            <p>Điện thoại: 0907012039</p>
+            <p>Email: sonpham2004123@gmail.com</p>
+          </div>
+        </div>
+        <div class="space-y-4">
+          <h4 class="text-sm font-bold text-white mb-4">THEO DÕI</h4>
+          <div class="flex gap-4">
+            <a aria-label="Mạng xã hội 1" class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center hover:bg-primary transition-all" href="https://www.facebook.com/son.nhat.3110">
+              <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12c0-5.523-4.477-10-10-10z"></path></svg>
+            </a>
+            <a aria-label="Mạng xã hội 2" class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center hover:bg-primary transition-all" href="https://github.com/son472004">
+              <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg>
+            </a>
+            <a aria-label="Gửi Email" class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center hover:bg-primary transition-all" href="https://mail.google.com/mail/u/1/#inbox">
+              <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M20 4H4C2.9 4 2.01 4.9 2.01 6L2 18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM20 18H4V8L12 13L20 8V18ZM12 11L4 6H20L12 11Z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="mt-12 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-500 uppercase font-bold tracking-widest">
+        <p>© 2026 Student Portfolio - NTTU NIIE Institute. Bản quyền đã được bảo lưu.</p>
+        <div class="flex gap-6">
+          <a class="hover:text-white" href="#">Chính sách bảo mật</a>
+          <a class="hover:text-white" href="#">Điều khoản dịch vụ</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- END: Footer -->
+</body>
+</html>
